@@ -128,5 +128,8 @@ return Rules.new({
 			}
 		})
 	end,
-	exportable={}
+	exportable={
+		Escape_sequences=Escape_sequences,
+		Slash=Slash
+	}
 })

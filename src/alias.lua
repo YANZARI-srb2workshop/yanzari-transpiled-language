@@ -18,5 +18,8 @@
 -- context shared by multiple instances.
 ---@alias context_shared<T> {Source: SourceCode, Context: T}
 
+-- It means nothing.
+---@alias null nil
+
 -- Export
 return nil
