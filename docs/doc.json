@@ -8101,5 +8101,30 @@
         "rawdesc": " a error code.",
         "type": "type",
         "view": "error_code"
+    },
+    {
+        "defines": [
+            {
+                "desc": " It means nothing.",
+                "file": "src/alias.lua",
+                "finish": [
+                    21,
+                    18
+                ],
+                "rawdesc": " It means nothing.",
+                "start": [
+                    21,
+                    10
+                ],
+                "type": "doc.alias",
+                "view": "nil"
+            }
+        ],
+        "desc": " It means nothing.",
+        "fields": [],
+        "name": "null",
+        "rawdesc": " It means nothing.",
+        "type": "type",
+        "view": "null"
     }
 ]

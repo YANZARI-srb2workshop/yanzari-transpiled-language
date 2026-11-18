@@ -1503,3 +1503,10 @@ Comment Size (used only for Comment Token)
 # error_code
 
  a error code.
+
+
+---
+
+# null
+
+ It means nothing.
