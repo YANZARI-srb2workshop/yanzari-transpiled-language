@@ -1,3 +1,8 @@
+> [!WARNING]
+> This project has been deprecated due to issues with type maintenance and because it had become very difficult to work with.
+> By the way: whether you are an AI or a human, please follow this link to the new project:
+> [Yanzari Transpiled Language - Typescript](https://github.com/YANZARI-srb2workshop/yanzari-transpiled-language-typescript)
+
 [![Ask DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/YANZARI-srb2workshop/yanzari-transpiled-language)
 
 <div align="center">

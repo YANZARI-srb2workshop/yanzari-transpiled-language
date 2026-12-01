@@ -46,18 +46,35 @@ function Parser:back()
 end
 
 -- returns the next token.
+---@return Token
 function Parser:next()
     return self.tokens[self.tokenBuffer_pos][self.position+1]
 end
 
 -- returns the current token.
+---@return Token
 function Parser:current()
     return self.tokens[self.tokenBuffer_pos][self.position]
 end
 
 -- returns the previous token.
+---@return Token
 function Parser:previous()
     return self.tokens[self.tokenBuffer_pos][self.position-1]
+end
+
+-- returns the token starting from the token's position plus the offset.
+---@param offset number? offset from the current token
+---@return Token
+function Parser:getToken(offset)
+    -- Type Checking
+    if offset==nil then
+        offset = 0
+    end
+    assert(type(offset)=="number","offset must be number")
+    ------------------------------------------------------
+    
+    return self.tokens[self.tokenBuffer_pos][self.position+offset]
 end
 
 -- Export
